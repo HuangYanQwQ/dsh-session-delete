@@ -1,0 +1,27 @@
+{
+  "name": "dsh-session-delete",
+  "version": "1.0.0",
+  "description": "Permanently delete one conversation from the DeepSeek Harness Web sidebar.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuangYanQwQ/dsh-session-delete.git"
+  },
+  "private": true,
+  "type": "module",
+  "engines": { "dsh": "0.2.2-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "session-files.js", "client.js", "cordis.patch.yml", "icon.svg", "locale/*.json"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-context-menu", "@deepseek-ai/dsh-client-ui-workspace"]
+    }
+  }
+}
