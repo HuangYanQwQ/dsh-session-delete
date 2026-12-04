@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Permanently remove a local conversation from its sidebar menu after confirmation."
+  }
+}
