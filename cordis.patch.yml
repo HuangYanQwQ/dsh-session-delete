@@ -1,0 +1,5 @@
+- insert:
+    - id: session-delete
+      name: dsh-session-delete
+      config:
+        sessionsRoot: !!js dshHomePath('sessions')
